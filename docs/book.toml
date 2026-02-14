@@ -1,0 +1,5 @@
+[book]
+authors = ["Dwordcito"]
+language = "en"
+src = "."
+title = "Wazuh technical documentation"
